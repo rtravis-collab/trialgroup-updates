@@ -3,6 +3,15 @@
   <channel>
     <title>Trial Print updates</title>
     <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Tue, 01 Dec 2026 17:34:36 GMT</pubDate>
+      <sparkle:version>10002</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/rtravis-collab/trialgroup-updates/releases/tag/trialprint-v1.0.2</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/rtravis-collab/trialgroup-updates/releases/download/trialprint-v1.0.2/TrialPrint-1.0.2.zip" sparkle:edSignature="9gx1PBy/Fv8lGpH2UJ1B2gLdmOPFZ8QaxdIssQvP0Aax39xRGEhxghEuBk+1yamrC5MLVpXcPXmaA7Zb4CVLAw==" length="10289917" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.0.1</title>
       <pubDate>Mon, 23 Nov 2026 16:32:36 GMT</pubDate>
       <sparkle:version>10001</sparkle:version>
