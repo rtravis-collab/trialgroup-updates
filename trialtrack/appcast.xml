@@ -3,6 +3,15 @@
   <channel>
     <title>TrialTrack updates</title>
     <item>
+      <title>Version 0.7.2</title>
+      <pubDate>Fri, 04 Dec 2026 18:01:39 GMT</pubDate>
+      <sparkle:version>702</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/rtravis-collab/trialgroup-updates/releases/tag/trialtrack-v0.7.2</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/rtravis-collab/trialgroup-updates/releases/download/trialtrack-v0.7.2/TrialTrack-0.7.2.zip" sparkle:edSignature="vFvUY7nZrfALtf+GO1CUZ4lqrgfH4xa/GdQJYpZsRVmruGbnWsX8XJJFSl96olspkGXI8MrBOqsxk4Agpix6AA==" length="15350800" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.7.1</title>
       <pubDate>Tue, 01 Dec 2026 17:40:56 GMT</pubDate>
       <sparkle:version>701</sparkle:version>
